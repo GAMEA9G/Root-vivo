@@ -56,6 +56,12 @@ that caused the problem .
   * step 7: run ```adb pull <boot_file_path  . ```
   * step 8: then your running folder should contain a file named boot and rename the file to boot.img
   * step 9: do step 3 : patch boot.img file from before insted of using boot.img from the zip file use the new boot.img
+## if Your kernal is not supported by https://github.com/4accccc/vivo-4.x-kernel-autopatch
+* use this https://github.com/4accccc/vivo-Magisk-suu for rooting
+* note most root apps does not work with this
+* i made some apps compactable with this type root
+* Adaway: https://github.com/GAMEA9G/AdAway-for-vivo-suu
+* 
 ## How to unroot phone 
 * power off/restart the phone and press volume up button it will reach the offical recovery mode of vivo
 * then choose repair phone if available
