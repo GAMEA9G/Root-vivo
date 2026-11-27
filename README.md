@@ -35,7 +35,9 @@ if it wont work .The reson is due to the boot.img file you patched has compactab
 
 find the software version of the preinstalled software it somewhat looks like this PD1987F_EX_A_6.70.72
 compare them with the zipfile you downloaded in my case the latest vertion given by vivo on their site is PD1987F_EX_A_6.70.72 and the pre installed frimware is this PD1987F_EX_A_6.71.42 which is greater than the official site has given
-that caused the problem 
+that caused the problem .
+
+#### if you installed boot.img and and wifi not working then unroot the phone before further proceeding
 #### If the installed version is less than the official version 
 
 
@@ -46,7 +48,7 @@ that caused the problem
 #### If the installed version is Greater than the official version 
   * Step 1: Get the recovery.img file from the zipfile
   * Step 2:Build TWRP for that device using https://www.hovatek.com/twrpbuilder/
-  * Step 3:Install the new recovery.img by using ```fastboot flash recovery recovery.img`
+  * Step 3:Install the new recovery.img by using ```fastboot flash recovery recovery.img```
   * step 4: run adb reboot recovery
   * step 5: some times it shows an black screen just press the power button to see its ui
   * step 5: open mount and click dissable mtp which make it connected as an adb device on your pc conform it by running adb devices
@@ -54,5 +56,12 @@ that caused the problem
   * step 7: run ```adb pull <boot_file_path  . ```
   * step 8: then your running folder should contain a file named boot and rename the file to boot.img
   * step 9: do step 3 : patch boot.img file from before insted of using boot.img from the zip file use the new boot.img
-
-
+## How to unroot phone 
+* power off/restart the phone and press volume up button it will reach the offical recovery mode of vivo
+* then choose repair phone if available
+* then go to recovery mode again and this time choose update software/frimware
+* then phone will get back its origninal boot.img and phone is now unrooted 
+### If you have any suggestions for improving the wording, grammar, or overall clarity, feel free to open a pull request. Contributions and improvements are always welcome!
+### resources that may be helpfull for unlocking bootloader
+* mtkclient https://github.com/bkerler/mtkclient
+* an xda form method to root vivo phones by downgrading the android version https://xdaforums.com/t/vivo-x60-pro-bootloader-unlock-downgrade-originos-3-with-android-13-how-to-guide-new-metod-nov2023.4640717/
