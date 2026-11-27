@@ -66,5 +66,4 @@ that caused the problem .
 * mtkclient https://github.com/bkerler/mtkclient
 * an xda form method to root vivo phones by downgrading the android version https://xdaforums.com/t/vivo-x60-pro-bootloader-unlock-downgrade-originos-3-with-android-13-how-to-guide-new-metod-nov2023.4640717/
 
-### If you have any suggestions for improving the wording, grammar, or overall clarity, feel free to open a pull request. Contributions and improvements are always welcome!
 ## If you have any suggestions for improving the wording, grammar, or overall clarity, feel free to open a pull request. Contributions and improvements are always welcome!
