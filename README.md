@@ -61,7 +61,10 @@ that caused the problem .
 * then choose repair phone if available
 * then go to recovery mode again and this time choose update software/frimware
 * then phone will get back its origninal boot.img and phone is now unrooted 
-### If you have any suggestions for improving the wording, grammar, or overall clarity, feel free to open a pull request. Contributions and improvements are always welcome!
-### resources that may be helpfull for unlocking bootloader
+
+## resources that may be helpfull for unlocking bootloader
 * mtkclient https://github.com/bkerler/mtkclient
 * an xda form method to root vivo phones by downgrading the android version https://xdaforums.com/t/vivo-x60-pro-bootloader-unlock-downgrade-originos-3-with-android-13-how-to-guide-new-metod-nov2023.4640717/
+
+### If you have any suggestions for improving the wording, grammar, or overall clarity, feel free to open a pull request. Contributions and improvements are always welcome!
+## If you have any suggestions for improving the wording, grammar, or overall clarity, feel free to open a pull request. Contributions and improvements are always welcome!
